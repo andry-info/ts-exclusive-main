@@ -5,7 +5,7 @@ await useTexts()
 await useImages()
 const img = useImg()
 const { m, lp, lang } = useLang()
-const tokyUrl = useRuntimeConfig().public.tokyUrl as string
+const { tokyUrl, siteUrl } = useRuntimeConfig().public as { tokyUrl: string, siteUrl: string }
 // La police principale est demandée dès le HTML (sinon le navigateur ne la découvre qu'en lisant le CSS)
 useHead({ link: [{ rel: 'preload', href: robotoFont, as: 'font', type: 'font/woff2', crossorigin: 'anonymous' }] })
 const socials = computed(() => [
@@ -61,7 +61,10 @@ const toTop = () => {
         <div class="bottom">
           <span>© {{ new Date().getFullYear() }} TS EXCLUSIVE · {{ m.footer.place }}. {{ m.footer.rights }}</span>
           <span class="right">
-            <a :href="tokyUrl" :title="m.nav.tokyTitle">{{ m.nav.toky }} ↗</a>
+            <span class="ts-sites" :aria-label="m.nav.sites">
+              <a :href="siteUrl" aria-current="true">{{ m.nav.ts }}</a>
+              <a :href="tokyUrl" :title="m.nav.tokyTitle">{{ m.nav.toky }} ↗</a>
+            </span>
             <a href="/admin">{{ m.footer.admin }}</a>
             <button type="button" class="totop" :aria-label="m.footer.top" @click="toTop"><i /></button>
           </span>

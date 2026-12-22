@@ -279,6 +279,8 @@
 .ts-footer .ts-thanks { margin: 14px 0 0; font-size: clamp(1.15rem, 1.5vw, 1.4rem); color: var(--steel-d); }
 .ts-footer .bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 20px 0 22px; border-top: 1px solid rgba(12, 38, 70, .16); font-size: 11px; letter-spacing: .14em; opacity: 1; color: rgba(12, 38, 70, .7); }
 .ts-footer .bottom .right { display: flex; align-items: center; gap: 22px; padding-right: 74px; }
+.ts-footer .bottom .ts-sites { display: flex; gap: 16px; }
+.ts-footer .bottom .ts-sites a[aria-current] { color: var(--navy); font-weight: 600; }
 .ts-footer .bottom a:hover { color: var(--navy); }
 .ts-footer .totop { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid rgba(12, 38, 70, .35); border-radius: var(--r-s); background: none; color: var(--navy); cursor: pointer; transition: background .4s var(--ease), color .4s var(--ease); }
 .ts-footer .totop i { width: 8px; height: 8px; border-top: 1.5px solid currentColor; border-left: 1.5px solid currentColor; transform: translateY(2px) rotate(45deg); }
