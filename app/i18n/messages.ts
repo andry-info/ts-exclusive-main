@@ -3,7 +3,7 @@
 // Les contenus gérés depuis l'admin (services, flotte, offres, FAQ...) sont traduits en base (colonne "en").
 
 const fr = {
-  nav: { services: 'Services', fleet: 'Flotte', experiences: 'Expériences', destinations: 'Destinations', contact: 'Contact', menu: 'Menu', close: 'Fermer', quote: 'Demander un devis', toky: 'Toky Service', tokyTitle: 'Location de véhicules : le site de Toky Service' },
+  nav: { services: 'Services', fleet: 'Flotte', experiences: 'Expériences', destinations: 'Destinations', contact: 'Contact', menu: 'Menu', close: 'Fermer', quote: 'Demander un devis', toky: 'Toky Service', tokyTitle: 'Location de véhicules : le site de Toky Service', ts: 'TS Exclusive', sites: 'Nos sites' },
   menu: {
     services: 'Services', fleet: 'Flotte', experiences: 'Expériences', destinations: 'Destinations',
     fleetItems: ['SUV haut de gamme', '4×4 / Mobilité tout-terrain', 'Toute la flotte'],
@@ -115,7 +115,7 @@ const fr = {
 }
 
 const en: typeof fr = {
-  nav: { services: 'Services', fleet: 'Fleet', experiences: 'Experiences', destinations: 'Destinations', contact: 'Contact', menu: 'Menu', close: 'Close', quote: 'Request a quote', toky: 'Toky Service', tokyTitle: 'Vehicle rental: the Toky Service website' },
+  nav: { services: 'Services', fleet: 'Fleet', experiences: 'Experiences', destinations: 'Destinations', contact: 'Contact', menu: 'Menu', close: 'Close', quote: 'Request a quote', toky: 'Toky Service', tokyTitle: 'Vehicle rental: the Toky Service website', ts: 'TS Exclusive', sites: 'Our websites' },
   menu: {
     services: 'Services', fleet: 'Fleet', experiences: 'Experiences', destinations: 'Destinations',
     fleetItems: ['Premium SUV', '4×4 / Field mobility', 'Entire fleet'],

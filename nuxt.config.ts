@@ -60,9 +60,9 @@ export default defineNuxtConfig({
     // SITE_URL (ou NUXT_PUBLIC_SITE_URL au démarrage) prime ; sinon l'adresse du site en ligne en production, localhost en développement.
     // L'adresse n'est volontairement pas déduite de l'en-tête Host de la requête : il peut être falsifié.
     public: {
-      siteUrl: process.env.SITE_URL || (process.env.NODE_ENV === 'production' ? 'https://velys-group.com' : 'http://localhost:3000'),
+      siteUrl: process.env.SITE_URL || (process.env.NODE_ENV === 'production' ? 'https://ts-exclusive.velys-group.com' : 'http://localhost:3000'),
       // Site de location TOKY SERVICE (sous-domaine) : lien de l'en-tête, du menu et du pied de page
-      tokyUrl: process.env.TOKY_URL || 'https://tokyservices.velys-group.com'
+      tokyUrl: process.env.TOKY_URL || 'https://toky-services.velys-group.com'
     }
   },
   hooks: {
